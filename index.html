@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Faouzi Survey | Bureau d'Ingénierie Topographique</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <meta name="description" content="Faouzi Survey - Bureau d'ingénierie topographique spécialisé en infrastructures, génie civil, auscultation et Lidar.">
+
+    <!-- Favicon -->
+    <link rel="icon" href="images/favicon.ico">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="images/logo.png" alt="Faouzi Survey Logo">
+            <span>Faouzi Survey</span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#expertise">Expertise</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Projets</a></li>
+            <li><a href="#contact" class="btn-nav">Contact</a></li>
+        </ul>
+
+        <div class="menu-toggle" id="mobile-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+</header>
+
+<!-- ===== HERO AVEC VIDEO ===== -->
+<section class="hero">
+    <video autoplay muted loop playsinline class="hero-video">
+        <source src="images/hero-video.mp4" type="video/mp4">
+    </video>
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+        <h1>Ingénierie Topographique de Haute Précision</h1>
+        <p>Des solutions innovantes pour les infrastructures stratégiques</p>
+        <a href="#contact" class="btn-main">Demander une étude</a>
+    </div>
+</section>
+
+<!-- ===== EXPERTISE ===== -->
+<section id="expertise" class="expertise">
+    <div class="container">
+        <div class="expertise-text">
+            <h2>Notre Expertise</h2>
+            <p>
+                Faouzi Survey accompagne les acteurs publics et privés dans la réalisation
+                de projets d'infrastructure complexes. Notre expertise couvre l’implantation,
+                l’auscultation d’ouvrages d’art, la cartographie Lidar et la photogrammétrie.
+            </p>
+
+            <div class="stats">
+                <div class="stat">
+                    <h3 class="counter" data-target="150">0</h3>
+                    <span>Projets réalisés</span>
+                </div>
+                <div class="stat">
+                    <h3 class="counter" data-target="12">0</h3>
+                    <span>Années d’expérience</span>
+                </div>
+                <div class="stat">
+                    <h3 class="counter" data-target="98">0</h3>
+                    <span>% Satisfaction client</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="expertise-image">
+            <img src="images/about.jpg" alt="Ingénieur topographe">
+        </div>
+    </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section id="services" class="services">
+    <h2 class="section-title">Nos Services</h2>
+
+    <div class="services-grid">
+        <div class="service-card">
+            <h3>Auscultation d'Ouvrages</h3>
+            <p>Surveillance millimétrique de ponts, barrages et tunnels.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Implantation & VRD</h3>
+            <p>Implantation haute précision pour routes et autoroutes.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Lidar & Drone</h3>
+            <p>Cartographie aérienne rapide et modélisation 3D.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Modélisation 3D</h3>
+            <p>Nuages de points et maquettes numériques terrain.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ===== PROJETS ===== -->
+<section id="projects" class="projects">
+    <h2 class="section-title">Projets Récents</h2>
+
+    <div class="projects-grid">
+        <div class="project-card">
+            <img src="images/project1.jpg" alt="">
+            <div class="project-overlay">
+                <h3>Autoroute Régionale</h3>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <img src="images/project2.jpg" alt="">
+            <div class="project-overlay">
+                <h3>Auscultation Pont Métallique</h3>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <img src="images/project3.jpg" alt="">
+            <div class="project-overlay">
+                <h3>Relevé Lidar 3D</h3>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== CARTE INTERACTIVE ===== -->
+<section class="map-section">
+    <h2>Notre Localisation</h2>
+    <div id="map"></div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="contact">
+    <h2>Contactez-nous</h2>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+            <h3>Coordonnées</h3>
+            <p><strong>Adresse :</strong> Rabat, Maroc</p>
+            <p><strong>Téléphone :</strong> +212 6 00 00 00 00</p>
+            <p><strong>Email :</strong> contact@faouzisurvey.ma</p>
+        </div>
+
+        <form action="https://formspree.io/f/TON_ID_ICI" method="POST" class="contact-form">
+            <input type="text" name="name" placeholder="Votre nom" required>
+            <input type="email" name="email" placeholder="Votre email" required>
+            <textarea name="message" placeholder="Décrivez votre projet..." required></textarea>
+            <button type="submit">Envoyer</button>
+        </form>
+
+    </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <p>© 2026 Faouzi Survey | Bureau d'Ingénierie Topographique</p>
+</footer>
+
+<!-- ===== SCRIPTS ===== -->
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
